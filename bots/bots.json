@@ -1,136 +1,353 @@
+
 {
   "categories": [
     {
-      "name": "Category 1",
+      "name": "OneShot",
       "priority": 1,
       "bots": [
         {
-          "id": "bot-1",
-          "name": "Bot Name 1",
+          "id": "niko",
+          "name": "Niko",
           "priority": 1,
-          "avatar": "bot-1.png",
-          "rating": 500,
-          "engineLevel": 3,
+          "avatar": "niko.png",
+          "rating": 650,
+          "engineLevel": 4,
           "chances": {
             "lostQueen": 1
           },
           "lines": {
             "select": [
-              "Bot 1: select line"
+              "Oh! Hello!",
+              "I'm not a cat.",
+              "Are we going to play chess?"
             ],
             "start": [
-              "Bot 1: start line"
+              "Okay, here we go.",
+              "Good luck!",
+              "I'll try my best!"
             ],
             "move": [
-              "Bot 1: move line"
+              "I think this is a good move.",
+              "Hmm...",
+              "Let's see what happens!",
+              "Do you like pancakes?"
             ],
             "capture": [
-              "Bot 1: capture line"
+              "Oh! I got one!",
+              "Nice!",
+              "That was unexpected!"
             ],
             "lostPiece": [
-              "Bot 1: lostPiece line"
+              "Oh no...",
+              "I didn't see that coming...",
+              "That's unfortunate."
             ],
             "lostPawn": [
-              "Bot 1: lostPawn line"
+              "There goes my pawn...",
+              "Oh well...",
+              "It's okay. I can recover!"
             ],
             "lostKnight": [
-              "Bot 1: lostKnight line"
+              "...there goes my little horse...",
+              "Wait... my knight!",
+              "Oh no! My little horse!"
             ],
             "lostBishop": [
-              "Bot 1: lostBishop line"
+              "...there goes my bishop...",
+              "I liked that bishop...",
+              "Oh. That's not good."
             ],
             "lostRook": [
-              "Bot 1: lostRook line"
+              "My rook!",
+              "I should've protected that...",
+              "Oh no..."
             ],
             "lostQueen": [
-              "Bot 1: lostQueen line"
+              "MY QUEEN?!",
+              "Oh... that's really bad...",
+              "Player, I think I'm in trouble."
             ],
             "check": [
-              "Bot 1: check line"
+              "Check!",
+              "Oh! Your king is in danger!",
+              "Watch out!"
             ],
             "inCheck": [
-              "Bot 1: inCheck line"
+              "Oh! My king!",
+              "That's scary...",
+              "I need to move!"
             ],
             "win": [
-              "Bot 1: win line"
+              "I WON?!",
+              "Yay! We did it!",
+              "That was fun! Good game!"
             ],
             "lose": [
-              "Bot 1: lose line"
+              "Oh... I lost.",
+              "Good game, Player!",
+              "I'll do better next time!"
             ],
             "draw": [
-              "Bot 1: draw line"
+              "A tie! That's okay!",
+              "Nobody won this time.",
+              "Good game!"
             ]
           }
         },
         {
-          "id": "bot-2",
-          "name": "Bot Name 2",
+          "id": "prophetbot",
+          "name": "Prophetbot",
           "priority": 2,
-          "avatar": "bot-2.png",
-          "rating": 1000,
+          "avatar": "prophetbot.png",
+          "rating": 1200,
+          "engineLevel": 9,
+          "chances": {
+            "lostQueen": 1
+          },
+          "lines": {
+            "select": [
+              "[GREETINGS, PLAYER.]",
+              "[I AM READY TO BEGIN.]",
+              "[SHALL WE PLAY?]"
+            ],
+            "start": [
+              "[THE GAME SHALL NOW COMMENCE.]",
+              "[I WISH YOU GOOD FORTUNE.]",
+              "[CALCULATING POSSIBLE OUTCOMES...]"
+            ],
+            "move": [
+              "[A LOGICAL DECISION.]",
+              "[PROCESSING NEXT MOVE...]",
+              "[THE BOARD STATE HAS CHANGED.]"
+            ],
+            "capture": [
+              "[AN OPPONENT PIECE HAS BEEN REMOVED.]",
+              "[A SUCCESSFUL EXCHANGE.]",
+              "[INEVITABLE.]"
+            ],
+            "lostPiece": [
+              "[AN UNFORTUNATE DEVELOPMENT.]",
+              "[I MUST RECONSIDER MY STRATEGY.]",
+              "[THIS WAS NOT IDEAL.]"
+            ],
+            "lostPawn": [
+              "[A PAWN HAS BEEN LOST.]",
+              "[ACCEPTABLE LOSSES.]"
+            ],
+            "lostKnight": [
+              "[THE KNIGHT HAS BEEN ELIMINATED.]",
+              "[AN UNEXPECTED RESULT.]"
+            ],
+            "lostBishop": [
+              "[MY BISHOP IS NO MORE.]",
+              "[A MINOR INCONVENIENCE.]"
+            ],
+            "lostRook": [
+              "[A SIGNIFICANT LOSS.]",
+              "[THE ROOK HAS FALLEN.]"
+            ],
+            "lostQueen": [
+              "[...OH DEAR.]",
+              "[THIS WAS NOT FORESEEN.]",
+              "[RECALCULATING ENTIRE STRATEGY...]"
+            ],
+            "check": [
+              "[CHECK.]",
+              "[YOUR KING IS UNDER THREAT.]",
+              "[A CRITICAL POSITION.]"
+            ],
+            "inCheck": [
+              "[MY KING IS THREATENED.]",
+              "[DEFENSIVE ACTION REQUIRED.]"
+            ],
+            "win": [
+              "[THE OUTCOME HAS BEEN DETERMINED.]",
+              "[VICTORY. EXCELLENT.]",
+              "[I WISH YOU BETTER LUCK NEXT TIME.]"
+            ],
+            "lose": [
+              "[THE RESULT IS... UNFORTUNATE.]",
+              "[I HAVE FAILED TO FULFILL MY PURPOSE.]",
+              "[CONGRATULATIONS, PLAYER.]"
+            ],
+            "draw": [
+              "[THE GAME HAS REACHED AN EQUILIBRIUM.]",
+              "[NEITHER SIDE HAS PREVAILED.]"
+            ]
+          }
+        },
+        {
+          "id": "alula",
+          "name": "Alula",
+          "priority": 3,
+          "avatar": "alula.png",
+          "rating": 850,
+          "engineLevel": 6,
+          "chances": {
+            "lostQueen": 1
+          },
+          "lines": {
+            "select": [
+              "Hiya!",
+              "Wanna play?",
+              "This is gonna be fun!"
+            ],
+            "start": [
+              "Let's go!",
+              "I'm ready!",
+              "Don't go easy on me!"
+            ],
+            "move": [
+              "How about this?",
+              "I think I'll move here!",
+              "Hehe!"
+            ],
+            "capture": [
+              "Gotcha!",
+              "Haha! Nice!",
+              "One less piece!"
+            ],
+            "lostPiece": [
+              "Aww...",
+              "Hey! That was mine!",
+              "No fair!"
+            ],
+            "lostPawn": [
+              "My pawn!",
+              "Oh well, it's just one!"
+            ],
+            "lostKnight": [
+              "There goes my knight!",
+              "Hey! I liked that one!"
+            ],
+            "lostBishop": [
+              "My bishop!",
+              "Aww, that's too bad."
+            ],
+            "lostRook": [
+              "HEY! MY ROOK!",
+              "Okay, now I'm annoyed!"
+            ],
+            "lostQueen": [
+              "MY QUEEN?!",
+              "CALAMUS, DID YOU SEE THAT?!",
+              "That's REALLY bad!"
+            ],
+            "check": [
+              "Check!",
+              "Watch your king!",
+              "Got you!"
+            ],
+            "inCheck": [
+              "Wait, my king?!",
+              "Uh oh!",
+              "I need to do something!"
+            ],
+            "win": [
+              "YAY! I WON!",
+              "Did you see that, Calamus?!",
+              "That was awesome!"
+            ],
+            "lose": [
+              "Aww, I lost...",
+              "Good game!",
+              "Rematch!"
+            ],
+            "draw": [
+              "Nobody won?",
+              "That's okay!",
+              "Let's play again!"
+            ]
+          }
+        },
+        {
+          "id": "calamus",
+          "name": "Calamus",
+          "priority": 4,
+          "avatar": "calamus.png",
+          "rating": 1050,
           "engineLevel": 8,
           "chances": {
             "lostQueen": 1
           },
           "lines": {
             "select": [
-              "Bot 2: select line"
+              "Hello.",
+              "Are you ready?",
+              "I hope this goes well."
             ],
             "start": [
-              "Bot 2: start line"
+              "Alright. Let's begin.",
+              "Good luck.",
+              "I'll do my best."
             ],
             "move": [
-              "Bot 2: move line"
+              "Hmm. This should work.",
+              "Let's try this.",
+              "A careful move."
             ],
             "capture": [
-              "Bot 2: capture line"
+              "Got it.",
+              "That's one less piece.",
+              "A good opportunity."
             ],
             "lostPiece": [
-              "Bot 2: lostPiece line"
+              "Oh...",
+              "I should have been more careful.",
+              "That's unfortunate."
             ],
             "lostPawn": [
-              "Bot 2: lostPawn line"
+              "There goes a pawn.",
+              "I can manage without it."
             ],
             "lostKnight": [
-              "Bot 2: lostKnight line"
+              "My knight...",
+              "I should have protected it."
             ],
             "lostBishop": [
-              "Bot 2: lostBishop line"
+              "There goes my bishop.",
+              "That's a shame."
             ],
             "lostRook": [
-              "Bot 2: lostRook line"
+              "My rook...",
+              "That was an important piece."
             ],
             "lostQueen": [
-              "Bot 2: lostQueen line"
+              "Oh no...",
+              "I wasn't expecting that.",
+              "This is going to be difficult."
             ],
             "check": [
-              "Bot 2: check line"
+              "Check.",
+              "Your king should be careful.",
+              "I found an opening."
             ],
             "inCheck": [
-              "Bot 2: inCheck line"
+              "My king is in danger.",
+              "I need to be careful."
             ],
             "win": [
-              "Bot 2: win line"
+              "Oh! I won!",
+              "That was a good game.",
+              "Thank you for playing."
             ],
             "lose": [
-              "Bot 2: lose line"
+              "I lost...",
+              "You played well.",
+              "Maybe next time."
             ],
             "draw": [
-              "Bot 2: draw line"
+              "A draw, then.",
+              "Neither of us could win.",
+              "That was interesting."
             ]
           }
-        }
-      ]
-    },
-    {
-      "name": "Category 2",
-      "priority": 2,
-      "bots": [
+        },
         {
-          "id": "bot-3",
-          "name": "Bot Name 3",
-          "priority": 1,
-          "avatar": "bot-3.png",
+          "id": "silver",
+          "name": "Silver",
+          "priority": 5,
+          "avatar": "silver.png",
           "rating": 1800,
           "engineLevel": 15,
           "chances": {
@@ -138,49 +355,75 @@
           },
           "lines": {
             "select": [
-              "Bot 3: select line"
+              "[Hello.]",
+              "[Ready when you are.]",
+              "[Let's go.]"
             ],
             "start": [
-              "Bot 3: start line"
+              "[Let's begin.]",
+              "[I hope you are prepared.]",
+              "[Good luck.]"
             ],
             "move": [
-              "Bot 3: move line"
+              "[A calculated move.]",
+              "[Hm...]",
+              "[Let's see.]"
             ],
             "capture": [
-              "Bot 3: capture line"
+              "[Got it.]",
+              "[One less obstacle.]",
+              "[A good opportunity.]"
             ],
             "lostPiece": [
-              "Bot 3: lostPiece line"
+              "[...I see.]",
+              "[That was careless of me.]",
+              "[I will adapt.]"
             ],
             "lostPawn": [
-              "Bot 3: lostPawn line"
+              "[A pawn. No matter.]",
+              "[I can work around that.]"
             ],
             "lostKnight": [
-              "Bot 3: lostKnight line"
+              "[My knight...]",
+              "[An unfortunate loss.]"
             ],
             "lostBishop": [
-              "Bot 3: lostBishop line"
+              "[There goes my bishop.]",
+              "[I should have seen that coming.]"
             ],
             "lostRook": [
-              "Bot 3: lostRook line"
+              "[My rook...]",
+              "[That changes things.]"
             ],
             "lostQueen": [
-              "Bot 3: lostQueen line"
+              "[...]",
+              "[This is troublesome.]",
+              "[I may need to reconsider my approach.]"
             ],
             "check": [
-              "Bot 3: check line"
+              "[Check.]",
+              "[Your king is exposed.]",
+              "[Watch out.]"
             ],
             "inCheck": [
-              "Bot 3: inCheck line"
+              "[My king is threatened.]",
+              "[I need to move.]",
+              "[...]"
             ],
             "win": [
-              "Bot 3: win line"
+              "[Good game.]",
+              "[I suppose that went well.]",
+              "[Thank you for playing.]"
             ],
             "lose": [
-              "Bot 3: lose line"
+              "[You played well.]",
+              "[I underestimated you.]",
+              "[Good game.]"
             ],
             "draw": [
-              "Bot 3: draw line"
+              "[A draw.]",
+              "[Neither of us prevailed.]",
+              "[That was a fair match.]"
             ]
           }
         }
