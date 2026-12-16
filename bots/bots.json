@@ -2,10 +2,12 @@
   "categories": [
     {
       "name": "Category 1",
+      "priority": 1,
       "bots": [
         {
           "id": "bot-1",
           "name": "Bot Name 1",
+          "priority": 1,
           "avatar": "bot-1.png",
           "rating": 500,
           "engineLevel": 3,
@@ -63,6 +65,7 @@
         {
           "id": "bot-2",
           "name": "Bot Name 2",
+          "priority": 2,
           "avatar": "bot-2.png",
           "rating": 1000,
           "engineLevel": 8,
@@ -121,10 +124,12 @@
     },
     {
       "name": "Category 2",
+      "priority": 2,
       "bots": [
         {
           "id": "bot-3",
           "name": "Bot Name 3",
+          "priority": 1,
           "avatar": "bot-3.png",
           "rating": 1800,
           "engineLevel": 15,
