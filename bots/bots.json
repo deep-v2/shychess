@@ -1,0 +1,185 @@
+{
+  "categories": [
+    {
+      "name": "Category 1",
+      "bots": [
+        {
+          "id": "bot-1",
+          "name": "Bot Name 1",
+          "avatar": "bot-1.png",
+          "rating": 500,
+          "engineLevel": 3,
+          "chances": {
+            "lostQueen": 1
+          },
+          "lines": {
+            "select": [
+              "Bot 1: select line"
+            ],
+            "start": [
+              "Bot 1: start line"
+            ],
+            "move": [
+              "Bot 1: move line"
+            ],
+            "capture": [
+              "Bot 1: capture line"
+            ],
+            "lostPiece": [
+              "Bot 1: lostPiece line"
+            ],
+            "lostPawn": [
+              "Bot 1: lostPawn line"
+            ],
+            "lostKnight": [
+              "Bot 1: lostKnight line"
+            ],
+            "lostBishop": [
+              "Bot 1: lostBishop line"
+            ],
+            "lostRook": [
+              "Bot 1: lostRook line"
+            ],
+            "lostQueen": [
+              "Bot 1: lostQueen line"
+            ],
+            "check": [
+              "Bot 1: check line"
+            ],
+            "inCheck": [
+              "Bot 1: inCheck line"
+            ],
+            "win": [
+              "Bot 1: win line"
+            ],
+            "lose": [
+              "Bot 1: lose line"
+            ],
+            "draw": [
+              "Bot 1: draw line"
+            ]
+          }
+        },
+        {
+          "id": "bot-2",
+          "name": "Bot Name 2",
+          "avatar": "bot-2.png",
+          "rating": 1000,
+          "engineLevel": 8,
+          "chances": {
+            "lostQueen": 1
+          },
+          "lines": {
+            "select": [
+              "Bot 2: select line"
+            ],
+            "start": [
+              "Bot 2: start line"
+            ],
+            "move": [
+              "Bot 2: move line"
+            ],
+            "capture": [
+              "Bot 2: capture line"
+            ],
+            "lostPiece": [
+              "Bot 2: lostPiece line"
+            ],
+            "lostPawn": [
+              "Bot 2: lostPawn line"
+            ],
+            "lostKnight": [
+              "Bot 2: lostKnight line"
+            ],
+            "lostBishop": [
+              "Bot 2: lostBishop line"
+            ],
+            "lostRook": [
+              "Bot 2: lostRook line"
+            ],
+            "lostQueen": [
+              "Bot 2: lostQueen line"
+            ],
+            "check": [
+              "Bot 2: check line"
+            ],
+            "inCheck": [
+              "Bot 2: inCheck line"
+            ],
+            "win": [
+              "Bot 2: win line"
+            ],
+            "lose": [
+              "Bot 2: lose line"
+            ],
+            "draw": [
+              "Bot 2: draw line"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Category 2",
+      "bots": [
+        {
+          "id": "bot-3",
+          "name": "Bot Name 3",
+          "avatar": "bot-3.png",
+          "rating": 1800,
+          "engineLevel": 15,
+          "chances": {
+            "lostQueen": 1
+          },
+          "lines": {
+            "select": [
+              "Bot 3: select line"
+            ],
+            "start": [
+              "Bot 3: start line"
+            ],
+            "move": [
+              "Bot 3: move line"
+            ],
+            "capture": [
+              "Bot 3: capture line"
+            ],
+            "lostPiece": [
+              "Bot 3: lostPiece line"
+            ],
+            "lostPawn": [
+              "Bot 3: lostPawn line"
+            ],
+            "lostKnight": [
+              "Bot 3: lostKnight line"
+            ],
+            "lostBishop": [
+              "Bot 3: lostBishop line"
+            ],
+            "lostRook": [
+              "Bot 3: lostRook line"
+            ],
+            "lostQueen": [
+              "Bot 3: lostQueen line"
+            ],
+            "check": [
+              "Bot 3: check line"
+            ],
+            "inCheck": [
+              "Bot 3: inCheck line"
+            ],
+            "win": [
+              "Bot 3: win line"
+            ],
+            "lose": [
+              "Bot 3: lose line"
+            ],
+            "draw": [
+              "Bot 3: draw line"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
