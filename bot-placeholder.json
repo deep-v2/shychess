@@ -10,9 +10,11 @@
           "priority": 1,
           "avatar": "bot-1.png",
           "rating": 500,
+          "flag": "2",
           "engineLevel": 3,
           "chances": {
-            "lostQueen": 1
+            "lostQueen": 1,
+            "misc": 0.3
           },
           "lines": {
             "select": [
@@ -51,6 +53,10 @@
             "inCheck": [
               "Bot 1: inCheck line"
             ],
+            "misc": [
+              "Bot 1: misc line 1",
+              "Bot 1: misc line 2"
+            ],
             "win": [
               "Bot 1: win line"
             ],
@@ -68,9 +74,11 @@
           "priority": 2,
           "avatar": "bot-2.png",
           "rating": 1000,
+          "flag": "2",
           "engineLevel": 8,
           "chances": {
-            "lostQueen": 1
+            "lostQueen": 1,
+            "misc": 0.3
           },
           "lines": {
             "select": [
@@ -109,6 +117,10 @@
             "inCheck": [
               "Bot 2: inCheck line"
             ],
+            "misc": [
+              "Bot 2: misc line 1",
+              "Bot 2: misc line 2"
+            ],
             "win": [
               "Bot 2: win line"
             ],
@@ -132,9 +144,11 @@
           "priority": 1,
           "avatar": "bot-3.png",
           "rating": 1800,
+          "flag": "2",
           "engineLevel": 15,
           "chances": {
-            "lostQueen": 1
+            "lostQueen": 1,
+            "misc": 0.3
           },
           "lines": {
             "select": [
@@ -172,6 +186,10 @@
             ],
             "inCheck": [
               "Bot 3: inCheck line"
+            ],
+            "misc": [
+              "Bot 3: misc line 1",
+              "Bot 3: misc line 2"
             ],
             "win": [
               "Bot 3: win line"
