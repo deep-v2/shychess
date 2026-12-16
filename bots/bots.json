@@ -18,7 +18,7 @@
           "lines": {
             "select": [
               "Oh! Hello!",
-              "I'm not a cat.",
+              "Hi, Player!",
               "Are we going to play chess?"
             ],
             "start": [
@@ -29,8 +29,7 @@
             "move": [
               "I think this is a good move.",
               "Hmm...",
-              "Let's see what happens!",
-              "Do you like pancakes?"
+              "Let's see what happens!"
             ],
             "capture": [
               "Oh! I got one!",
@@ -91,6 +90,20 @@
               "A tie! That's okay!",
               "Nobody won this time.",
               "Good game!"
+            ],
+            "misc": [
+              "I'm not a cat.",
+              "meow",
+              "I see.",
+              "I wonder what Player is doing...",
+              "Do you think there are pancakes in this world?",
+              "I'm getting a little sleepy...",
+              "I hope the sun is okay.",
+              "This board is kinda cozy.",
+              "I wonder if the pieces have feelings.",
+              "Player, are you still there?",
+              "I wish I had a glass of milk.",
+              "It's nice playing with you!"
             ]
           }
         },
@@ -173,6 +186,19 @@
             "draw": [
               "[THE GAME HAS REACHED AN EQUILIBRIUM.]",
               "[NEITHER SIDE HAS PREVAILED.]"
+            ],
+            "misc": [
+              "[I AM NOT PROGRAMMED TO FEEL.]",
+              "[I WILL NOW PROVIDE YOU WITH VITAL INFORMATION!]",
+              "[BEEP BOOP.]",
+              "[PROCESSING...]",
+              "[HAVE YOU SEEN THE MESSIAH?]",
+              "[THIS IS A COMPLETELY NORMAL CHESS MATCH.]",
+              "[ERROR: UNEXPECTED MOVE.]",
+              "[MY PURPOSE IS TO SERVE.]",
+              "[PLEASE DO NOT UNPLUG ME.]",
+              "[CALCULATING...]",
+              "[I HAVE NOTHING ELSE TO REPORT.]"
             ]
           }
         },
@@ -257,6 +283,20 @@
               "Nobody won?",
               "That's okay!",
               "Let's play again!"
+            ],
+            "misc": [
+              "You saved me!",
+              "Thank you!",
+              "Yay!",
+              "I wonder when our friend will come back...",
+              "Calamus, look!",
+              "Do you think I could beat you at chess?",
+              "I like this game!",
+              "Have you ever seen a flying machine?",
+              "I wonder what Niko is doing.",
+              "Hehe!",
+              "I wish we could play outside.",
+              "This is really fun!"
             ]
           }
         },
@@ -340,6 +380,19 @@
               "A draw, then.",
               "Neither of us could win.",
               "That was interesting."
+            ],
+            "misc": [
+              "Oh my stars!",
+              "Sorry for my rudeness!",
+              "Is Alula doing alright?",
+              "I hope she's safe.",
+              "It's quite peaceful here.",
+              "I wonder what Niko is up to.",
+              "Alula would probably enjoy this game.",
+              "Please excuse me for a moment.",
+              "I should probably check on my sister.",
+              "It's nice to have some company.",
+              "I think I'm getting better at this."
             ]
           }
         },
@@ -424,6 +477,19 @@
               "[A draw.]",
               "[Neither of us prevailed.]",
               "[That was a fair match.]"
+            ],
+            "misc": [
+              "Let's go.",
+              "Alright.",
+              "Hm...",
+              "The mines were rather quiet today.",
+              "I wonder how the others are doing.",
+              "It's nice to have someone to talk to.",
+              "Would you like to take a break?",
+              "I don't mind waiting.",
+              "The world is an interesting place.",
+              "I hope Niko is doing well.",
+              "Sometimes silence is comforting."
             ]
           }
         }
